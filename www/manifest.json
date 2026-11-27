@@ -1,0 +1,16 @@
+{
+  "name": "أكاديمية بايثون والذكاء الاصطناعي | PyAI Academy",
+  "short_name": "PyAI Academy",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F7F1E5",
+  "theme_color": "#0E4027",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}

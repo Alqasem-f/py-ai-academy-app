@@ -1,0 +1,6 @@
+{
+  "appId": "com.alqasem.pyaiacademy",
+  "appName": "PyAI Academy",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}

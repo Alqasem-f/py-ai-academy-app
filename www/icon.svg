@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="110" fill="#0E4027"/>
+  <rect x="28" y="28" width="456" height="456" rx="88" fill="none" stroke="#B88A44" stroke-width="10"/>
+  <text x="256" y="290" text-anchor="middle" fill="#F7F1E5" font-family="Segoe UI, Arial, sans-serif" font-size="210" font-weight="900">Py</text>
+  <text x="256" y="388" text-anchor="middle" fill="#D4A75E" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="800">AI ACADEMY</text>
+</svg>
