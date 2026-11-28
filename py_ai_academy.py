@@ -2530,6 +2530,17 @@ HTML_PAGE = r"""<!DOCTYPE html>
   }
   .header-start { display: flex; align-items: center; gap: 14px; }
 
+  .app-footer {
+    text-align: center;
+    padding: 20px 16px 26px;
+    margin-top: 24px;
+    border-top: 1px solid var(--border);
+    color: var(--text-muted);
+    font-size: 13.5px;
+    font-weight: 700;
+  }
+  .app-footer span { color: var(--text-main); font-weight: 800; }
+
   .hidden { display: none !important; }
 </style>
 </head>
@@ -2998,6 +3009,10 @@ HTML_PAGE = r"""<!DOCTYPE html>
   </section>
 </main>
 
+<footer class="app-footer" id="app-footer">
+  <span id="app-footer-text">تم العمل بواسطة المهندس القاسم حمران</span>
+</footer>
+
 <!-- نافذة تنبيه بدء الاختبار -->
 <div class="modal-backdrop" id="quiz-alert-modal">
   <div class="modal-box">
@@ -3332,6 +3347,7 @@ function applyLangUI() {
   if (alBtns[0]) alBtns[0].textContent = isEn ? "Cancel & Review Lesson" : "إلغاء ومراجعة الدرس";
   if (alBtns[1]) alBtns[1].textContent = isEn ? "I Agree — Start Exam Now" : "أتعهد بالالتزام وبدء الاختبار الآن";
 
+  sT("app-footer-text", "تم العمل بواسطة المهندس القاسم حمران", "Developed by Eng. Alqasem Humran");
   applyTheme(localStorage.getItem(THEME_KEY) || "light");
 }
 
